@@ -104,19 +104,3 @@ sync && diskutil eject "/Volumes/ADV360"
 ```
 
 7. Close V-Drive mode on the keyboard. If needed, unplug/replug or press `SmartSet + 1` to load profile 1.
-
----
-
-# Kinesis Advantage360 Pro (ZMK, Bluetooth)
-
-No V-Drive on the Pro. Remap is done on the Mac (no firmware flash):
-
-```sh
-./kinesis-360-pro-mac.sh
-```
-
-- Device: VendorID `0x1D50`, ProductID `0x615E` (`hidutil list -m keyboard`).
-- Default ZMK top thumb row: `LCtrl LAlt | LGUI RCtrl` -> becomes `Cmd Opt | Ctrl Cmd`.
-- Writes `com.apple.keyboard.modifiermapping.7504-24926-0` (persists, same as System Settings > Keyboard > Modifier Keys) and applies now with `hidutil`.
-- Undo: `defaults -currentHost delete -g com.apple.keyboard.modifiermapping.7504-24926-0`, then reconnect.
-- Firmware alternative: Kinesis Clique or fork `KinesisCorporation/Adv360-Pro-ZMK`.
