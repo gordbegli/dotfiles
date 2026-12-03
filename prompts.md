@@ -1,3 +1,9 @@
+> [!NOTE]
+> 
+> First 4 from [here](https://www.youtube.com/watch?v=rF50NzSIpik&t=60s)
+> Last from [here](https://x.com/mitchellh/status/2089111740395270615)
+> 
+
 # **Goated Prompts**
 
 **Simplification:**
