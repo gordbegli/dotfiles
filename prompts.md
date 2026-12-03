@@ -1,5 +1,5 @@
-> [!Source]
->  https://www.youtube.com/watch?v=rF50NzSIpik
+> [!NOTE]
+>  Source: https://www.youtube.com/watch?v=rF50NzSIpik
 > 
 
 # **Goated Prompts**
@@ -22,8 +22,8 @@
 
 ---
 
-> [!Source]
-> https://x.com/mitchellh/status/2089111740395270615
+> [!NOTE]
+> Source: https://x.com/mitchellh/status/2089111740395270615
 > 
 
 
