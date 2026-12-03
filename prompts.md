@@ -1,7 +1,5 @@
-> [!NOTE]
-> 
-> First 4 from [here](https://www.youtube.com/watch?v=rF50NzSIpik&t=60s)
-> Last from [here](https://x.com/mitchellh/status/2089111740395270615)
+> [!Source]
+>  https://www.youtube.com/watch?v=rF50NzSIpik
 > 
 
 # **Goated Prompts**
@@ -21,6 +19,12 @@
 **Handoffs:**
 
 > This plan sounds good. Make me a handoff prompt for another highly capable, trusted agent to work on as a markdown artifact. I'll copy and paste it myself. Don't be overly defensive, trust the agent.
+
+---
+
+> [!Source]
+> https://x.com/mitchellh/status/2089111740395270615
+> 
 
 
 **Adversarial Review**
