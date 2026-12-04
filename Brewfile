@@ -10,8 +10,6 @@ brew "pi-coding-agent"
 brew "uv"
 # Memory training application
 cask "anki"
-# Free and open-source image editor
-cask "gimp"
 # Web browser
 cask "google-chrome"
 # Free cross-platform office suite, fresh version
