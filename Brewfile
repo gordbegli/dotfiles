@@ -18,3 +18,5 @@ cask "libreoffice"
 cask "openmtp"
 # Terminal multiplexer with persistent sessions
 cask "rex-app"
+# Terminal-based web browser
+cask "terminal-browser"
