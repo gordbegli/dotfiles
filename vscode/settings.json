@@ -37,7 +37,8 @@
     "workbench.layoutControl.enabled": true,
     "workbench.editor.editorActionsLocation": "titleBar",
     "editor.fontSize": 16,
-    "terminal.integrated.fontSize": 16,
+    "terminal.integrated.fontSize": 19,
     "workbench.colorTheme": "Solarized Light",
-    "terminal.integrated.commandsToSkipShell": ["-workbench.action.toggleSidebarVisibility", "workbench.action.createTerminalEditorSameGroup"]
+    "terminal.integrated.commandsToSkipShell": ["-workbench.action.toggleSidebarVisibility", "workbench.action.createTerminalEditorSameGroup"],
+    "workbench.editor.autoLockGroups": { "terminalEditor": false }
 }

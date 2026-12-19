@@ -20,5 +20,11 @@
   { "key": "cmd+shift+d", "command": "runCommands",
     "args": {"commands": ["workbench.action.newGroupBelow","workbench.action.createTerminalEditor"]}},
   { "key": "cmd+d","command": "runCommands",
-    "args": {"commands": ["workbench.action.newGroupRight","workbench.action.createTerminalEditor"]}}
+    "args": {"commands": ["workbench.action.newGroupRight","workbench.action.createTerminalEditor"]}},
+  // cmd+= / -: terminal font size
+  { "key": "cmd+=", "command": "workbench.action.terminal.fontZoomIn" },
+  { "key": "cmd+-", "command": "workbench.action.terminal.fontZoomOut" },
+  // cmd+shift+= / -: editor/window zoom
+  { "key": "shift+cmd+=", "command": "workbench.action.zoomIn" },
+  { "key": "shift+cmd+-", "command": "workbench.action.zoomOut" }
 ]
