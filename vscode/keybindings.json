@@ -24,7 +24,7 @@
   // cmd+= / -: terminal font size
   { "key": "cmd+=", "command": "workbench.action.terminal.fontZoomIn" },
   { "key": "cmd+-", "command": "workbench.action.terminal.fontZoomOut" },
-  // cmd+shift+= / -: editor/window zoom
-  { "key": "shift+cmd+=", "command": "workbench.action.zoomIn" },
-  { "key": "shift+cmd+-", "command": "workbench.action.zoomOut" }
+  // cmd+shift+= / -: editor font size
+  { "key": "shift+cmd+=", "command": "editor.action.fontZoomIn" },
+  { "key": "shift+cmd+-", "command": "editor.action.fontZoomOut" }
 ]
