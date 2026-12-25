@@ -10,6 +10,7 @@
     "workbench.enableExperiments": false,
     "editor.gotoLocation.multipleDefinitions": "goto",
     "editor.tabSize": 2,
+    "editor.rulers": [80],
     "diffEditor.renderSideBySide": false,
     "git.blame.editorDecoration.enabled": false,
     "git.blame.statusBarItem.enabled": true,
@@ -37,8 +38,7 @@
     "workbench.layoutControl.enabled": true,
     "workbench.editor.editorActionsLocation": "titleBar",
     "editor.fontSize": 16,
-    "terminal.integrated.fontSize": 19,
-    "workbench.colorTheme": "Solarized Light",
+    "terminal.integrated.fontSize": 20,
     "terminal.integrated.commandsToSkipShell": ["-workbench.action.toggleSidebarVisibility", "workbench.action.createTerminalEditorSameGroup"],
     "workbench.editor.autoLockGroups": { "terminalEditor": false }
 }
